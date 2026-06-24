@@ -1,0 +1,9 @@
+pandas
+sqlalchemy
+mysql-connector-python
+matplotlib
+seaborn
+wordcloud
+transformers
+jupyter
+ipykernel

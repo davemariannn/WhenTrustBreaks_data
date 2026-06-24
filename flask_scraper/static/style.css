@@ -1,0 +1,123 @@
+body
+{
+	background: #191f28;
+	color: #ccccb5;
+	font-family: roboto;
+	font-size: 18px;
+	margin: auto;
+	padding-left: 15%;
+	padding-right: 15%;
+}
+
+header a
+{
+	color: #ccccb5;
+	text-decoration: none;
+}
+
+main
+{
+	width: 80%;
+	margin: auto;
+}
+
+footer
+{
+	position: fixed;
+ 	left: 0;
+ 	bottom: 0;
+  	width: 90%;
+	font-size: 12px;
+	color: #4b5975;
+	margin-left: 5%;
+	margin-right: auto;
+	margin-bottom: 2%;
+}
+
+h1
+{
+	font-family: league spartan;
+}
+
+.alert 
+{
+	background: #141a22;
+	font-size: 12px;
+	color: #4b5975;
+	width: 80%;
+	margin: auto;
+	padding: 10px;
+	text-align: center;
+	border-radius: 10px;
+}
+
+.buttons 
+{
+    width: 80%;
+    margin: auto;
+}
+
+.buttons button
+{
+    display: inline;
+    width: 39.5%;
+    margin: 2.5% 5% 2.5% 5%;
+    padding: 20px 10px 20px 10px;
+    background: #ccccb5;
+    color: #191f28;
+    border: none;
+    border-radius: 10px;
+    font-family: league spartan;
+    font-weight: bold;
+    font-size: 18px;
+    
+}
+
+.buttons button:hover
+{
+    background: red;
+}
+
+.diagrams
+{
+    background: #141a22;
+    min-height: 300px;
+    width: 100%;
+    margin: 20px 0px 20px 0px;
+    padding: 10px;
+    text-align: center;
+    border-radius: 10px;
+}
+
+.nav 
+{
+	list-style-type: none;
+  	margin: 0;
+  	padding: 0;
+}
+
+.left li
+{
+	float: left;
+}
+
+.right li
+{
+	float: right;
+	margin-right:30px;
+}
+
+.nav li a
+{
+	display: block;
+  	font-size: 12px;
+  	padding-left:5px;
+  	padding-right:5px;
+	color: #4b5975;
+}
+
+.nav li a:hover
+{
+	font-size: 12px;
+	color: #4b5975;
+}
